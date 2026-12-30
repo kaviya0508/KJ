@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KJ | Connect. Share. Discover.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <h1 class="logo">KJ<span>.</span></h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search posts..."
+            >
+        </div>
+
+        <div class="nav-profile">
+            <div class="avatar">K</div>
+            <span>My Account</span>
+        </div>
+
+    </header>
+
+
+    <!-- Main Layout -->
+    <div class="main-container">
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+
+            <div class="profile-card">
+
+                <div class="cover"></div>
+
+                <div class="avatar profile-avatar">K</div>
+
+                <h3>KJ User</h3>
+                <p>@kj_user</p>
+
+                <div class="profile-stats">
+
+                    <div>
+                        <strong id="postCount">0</strong>
+                        <small>Posts</small>
+                    </div>
+
+                    <div>
+                        <strong>120</strong>
+                        <small>Followers</small>
+                    </div>
+
+                    <div>
+                        <strong>85</strong>
+                        <small>Following</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <nav class="menu">
+
+                <a href="#home" class="active">⌂ Home</a>
+                <a href="#feed">◎ Explore</a>
+                <a href="#create-post">＋ Create Post</a>
+                <a href="#suggestions">♧ Find People</a>
+                <a href="#profile">♙ My Profile</a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Feed -->
+        <main class="feed" id="home">
+
+            <section class="welcome">
+
+                <span class="welcome-label">YOUR SOCIAL SPACE</span>
+
+                <h2>Good to see you! 👋</h2>
+
+                <p>
+                    Share your thoughts, discover new people
+                    and make every moment count.
+                </p>
+
+            </section>
+
+
+            <!-- Create Post -->
+            <section class="create-post" id="create-post">
+
+                <h3>Create something today</h3>
+
+                <textarea
+                    id="postContent"
+                    placeholder="What's happening in your world?"
+                ></textarea>
+
+                <div class="post-actions">
+
+                    <span>✦ Share your moment</span>
+
+                    <button id="publishBtn">
+                        Publish Post
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Feed Posts -->
+            <section id="postsContainer">
+
+                <!-- Post 1 -->
+                <article class="post">
+
+                    <div class="post-header">
+
+                        <div class="avatar">A</div>
+
+                        <div>
+                            <h4>Alex Morgan</h4>
+                            <small>@alex_morgan · 2 hours ago</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-text">
+                        New beginnings, new experiences!
+                        Excited to share my journey here. ✨
+                    </p>
+
+                    <div class="post-footer">
+
+                        <button class="like-btn">
+                            ♡ Like <span>24</span>
+                        </button>
+
+                        <button class="comment-toggle">
+                            ♧ Comment
+                        </button>
+
+                    </div>
+
+                    <div class="comment-section">
+
+                        <div class="comments-list"></div>
+
+                        <div class="comment-input">
+
+                            <input
+                                type="text"
+                                placeholder="Write a comment..."
+                            >
+
+                            <button class="comment-submit">
+                                Send
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Post 2 -->
+                <article class="post">
+
+                    <div class="post-header">
+
+                        <div class="avatar pink">S</div>
+
+                        <div>
+                            <h4>Sophia Lee</h4>
+                            <small>@sophia_lee · 4 hours ago</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-text">
+                        A little positivity can change your
+                        entire day. Keep smiling! 🧡
+                    </p>
+
+                    <div class="post-footer">
+
+                        <button class="like-btn">
+                            ♡ Like <span>42</span>
+                        </button>
+
+                        <button class="comment-toggle">
+                            ♧ Comment
+                        </button>
+
+                    </div>
+
+                    <div class="comment-section">
+
+                        <div class="comments-list"></div>
+
+                        <div class="comment-input">
+
+                            <input
+                                type="text"
+                                placeholder="Write a comment..."
+                            >
+
+                            <button class="comment-submit">
+                                Send
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar" id="suggestions">
+
+            <div class="suggestions-card">
+
+                <h3>People to discover</h3>
+
+                <!-- Michelle -->
+                <div class="suggestion">
+
+                    <div class="avatar pink">M</div>
+
+                    <div class="suggestion-info">
+                        <strong>Michelle</strong>
+                        <small>@michelle</small>
+                    </div>
+
+                    <button
+                        class="follow-btn"
+                        data-username="michelle">
+                        Follow
+                    </button>
+
+                </div>
+
+
+                <!-- James -->
+                <div class="suggestion">
+
+                    <div class="avatar blue">J</div>
+
+                    <div class="suggestion-info">
+                        <strong>James</strong>
+                        <small>@james_01</small>
+                    </div>
+
+                    <button
+                        class="follow-btn"
+                        data-username="james_01">
+                        Follow
+                    </button>
+
+                </div>
+
+
+                <!-- Rachel -->
+                <div class="suggestion">
+
+                    <div class="avatar green">R</div>
+
+                    <div class="suggestion-info">
+                        <strong>Rachel</strong>
+                        <small>@rachel</small>
+                    </div>
+
+                    <button
+                        class="follow-btn"
+                        data-username="rachel">
+                        Follow
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-card">
+
+                <h3>About KJ</h3>
+
+                <p>
+                    A little space to connect, share
+                    and discover something new.
+                </p>
+
+                <small>© 2026 KJ Social Platform</small>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
